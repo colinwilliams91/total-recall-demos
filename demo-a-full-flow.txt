@@ -843,9 +843,9 @@ torec version dev
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
-┃   Custom  (advanced — any OpenAI-compatible endpoint)
 ────────────────────────────────────────────────────────────────────────────────
 > go install github.com/colinwilliams91/total-recall/cmd/torec@latest
 > torec --version
@@ -861,9 +861,9 @@ torec version dev
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
-┃   Custom  (advanced — any OpenAI-compatible endpoint)
 ────────────────────────────────────────────────────────────────────────────────
 > go install github.com/colinwilliams91/total-recall/cmd/torec@latest
 > torec --version
@@ -879,9 +879,9 @@ torec version dev
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
-┃   Custom  (advanced — any OpenAI-compatible endpoint)
 ────────────────────────────────────────────────────────────────────────────────
 > go install github.com/colinwilliams91/total-recall/cmd/torec@latest
 > torec --version
@@ -999,6 +999,60 @@ torec version dev
 ✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-rec
 all-demos/.tmp-tr-home/config.yaml
   Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-rec
+all-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-rec
+all-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-rec
+all-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
 
 Next: cd into your project and run torec repo.
 >
@@ -1518,7 +1572,7 @@ Evaluating...
 
 Press any key to continue...
 ✓ Correct.
-[master 0748939] feat: exponential backoff note
+[master-02 ecb2e34] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
@@ -1536,7 +1590,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master 0748939] feat: exponential backoff note
+[master-02 ecb2e34] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
@@ -1554,7 +1608,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master 0748939] feat: exponential backoff note
+[master-02 ecb2e34] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1572,7 +1626,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master 0748939] feat: exponential backoff note
+[master-02 ecb2e34] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1590,7 +1644,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master 0748939] feat: exponential backoff note
+[master-02 ecb2e34] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 

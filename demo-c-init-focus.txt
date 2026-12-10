@@ -608,12 +608,12 @@
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
 ┃   Custom  (advanced — any OpenAI-compatible endpoint)
 
 ↑ up • ↓ down • / filter • enter submit
-
 ────────────────────────────────────────────────────────────────────────────────
 > torec init
 
@@ -626,12 +626,12 @@
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
 ┃   Custom  (advanced — any OpenAI-compatible endpoint)
 
 ↑ up • ↓ down • / filter • enter submit
-
 ────────────────────────────────────────────────────────────────────────────────
 > torec init
 
@@ -644,12 +644,156 @@
 ┃   MiniMax  (e.g. MiniMax-M3)
 ┃   DeepSeek  (e.g. deepseek-v4-pro)
 ┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
 ┃   Ollama  (local)
 ┃   LM Studio  (local)
 ┃   Custom  (advanced — any OpenAI-compatible endpoint)
 
 ↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
 
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃ > Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃ > Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
 ────────────────────────────────────────────────────────────────────────────────
 > torec init
 
@@ -764,6 +908,60 @@ shift+tab back • enter submit
 ✓ User config saved to /home/colin/Projects/oss/total-recall-group/t
 otal-recall-demos/.tmp-tr-home/config.yaml
   Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running
+┃ 'torec serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the
+┃ next login.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/t
+otal-recall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running
+┃ 'torec serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the
+┃ next login.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/t
+otal-recall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running
+┃ 'torec serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the
+┃ next login.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/t
+otal-recall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
 
 Next: cd into your project and run torec repo.
 >
@@ -1156,7 +1354,7 @@ estion
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331
+✓ Daemon running on localhost:7331 (pid 3077837)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1169,12 +1367,12 @@ ai:
 recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
+  resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
-hooks:
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331
+✓ Daemon running on localhost:7331 (pid 3077837)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1187,12 +1385,12 @@ ai:
 recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
+  resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
-hooks:
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331
+✓ Daemon running on localhost:7331 (pid 3077837)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1205,12 +1403,12 @@ ai:
 recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
+  resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
-hooks:
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331
+✓ Daemon running on localhost:7331 (pid 3077837)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1223,7 +1421,7 @@ ai:
 recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
+  resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
-hooks:
 ────────────────────────────────────────────────────────────────────────────────

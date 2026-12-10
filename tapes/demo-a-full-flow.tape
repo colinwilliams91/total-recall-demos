@@ -65,6 +65,9 @@ Backspace 22
 Type "env:TR_DEMO_KEY"
 Tab
 Enter
+Wait+Screen /Start the daemon automatically/
+Sleep 1000ms
+Type "n"               # decline: the daemon already runs from setup
 Wait
 Sleep 1000ms
 
