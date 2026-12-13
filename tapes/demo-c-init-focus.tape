@@ -5,7 +5,7 @@ Output demo-c-init-focus.gif
 Output demo-c-init-focus.txt
 
 Set Shell bash
-Set FontSize 20
+Set FontSize 18
 Set Width 1000
 Set Height 640
 Set Theme "TokyoNight"
@@ -13,7 +13,7 @@ Set WindowBar Colorful
 Set BorderRadius 10
 Set Margin 16
 Set MarginFill "#1a1b26"
-Set CursorBlink false
+Set CursorBlink true
 Set TypingSpeed 60ms
 Set PlaybackSpeed 1.0
 
