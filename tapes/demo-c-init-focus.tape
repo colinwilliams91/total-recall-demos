@@ -89,6 +89,11 @@ Sleep 600ms
 Type "torec status"
 Enter
 Wait
+Sleep 1200ms
+# one-row reveal: the typed command sits just above the fold in scrollback
+ScrollUp 2
+Sleep 1400ms
+ScrollDown 2              # settle back to the live prompt (extra step clamps harmlessly)
 Sleep 2000ms
 
 # hold on the final frame

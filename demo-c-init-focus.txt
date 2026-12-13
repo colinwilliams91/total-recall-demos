@@ -1354,7 +1354,7 @@ estion
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3077837)
+✓ Daemon running on localhost:7331 (pid 3884908)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1372,7 +1372,7 @@ prompt-asset:
   drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3077837)
+✓ Daemon running on localhost:7331 (pid 3884908)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1390,7 +1390,7 @@ prompt-asset:
   drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3077837)
+✓ Daemon running on localhost:7331 (pid 3884908)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
@@ -1408,7 +1408,79 @@ prompt-asset:
   drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3077837)
+✓ Daemon running on localhost:7331 (pid 3884908)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
+o]  level...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 3884908)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
+o]  level...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 3884908)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
+o]  level...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 3884908)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
+o]  level...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 3884908)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [rep
 o]  level...
 
