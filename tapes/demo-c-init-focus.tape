@@ -78,7 +78,8 @@ Show
 Type "torec serve"
 Sleep 900ms
 Hide
-Type " >/dev/null 2>&1 &"  # finish off-camera: daemon boots, job notice hidden
+Ctrl+U                    # drop the theater line: a plain "&" job wedges later TUI scenes (upstream bug)
+Type "setsid torec serve >/dev/null 2>&1 </dev/null &"  # detached daemon: own session, no tty
 Enter
 Sleep 1400ms
 Type "clear"               # wipe redirects + job PID from the visible screen
@@ -101,6 +102,7 @@ Sleep 2000ms
 
 # cleanup
 Hide
-Type "kill %1 2>/dev/null"
+Type "pkill -x torec 2>/dev/null"
 Enter
+Wait
 Sleep 400ms

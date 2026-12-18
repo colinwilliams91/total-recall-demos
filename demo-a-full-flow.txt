@@ -1,0 +1,1713 @@
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> go install github.com/colinwilliams91/total-recall/cmd/torec@latest
+> torec --version
+torec version dev
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  ***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃   Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃   Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃   Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis....
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Opus)
+┃   OpenAI (e.g. GPT-6)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Opus)
+┃   OpenAI (e.g. GPT-6)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+┃ ..).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+┃ ..).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+┃ ..).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+┃ ..).
+┃ >
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+┃ ..).
+┃ > env:TR_DEMO_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  API Key
+  Use env:VAR_NAME so your key is never stored in plaintext.
+  Set the variable in your shell profile (e.g. export ANTHROPIC_API_KEY=sk-.
+  ..).
+  > env:TR_DEMO_KEY
+
+┃ Model
+┃ Model name to use for recall questions.
+┃ > claude-sonnet-4-5
+
+shift+tab back • enter submit
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃   Yes     No
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃   Yes     No
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart....
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
+  ----------------------------------------
+  torec on PATH..................... OK
+  conversation analysis............. ENABLED
+
+  ai provider....................... anthropic / claude-sonnet-4-5
+  user config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tmp-tr-home/config.yaml
+  daemon autostart.................. OFF
+  recall loop....................... ARMED
+
+Next: cd into your project and run torec repo.
+> torec repo
+  repo config....................... /home/colin/Projects/oss/total-recall-g
+roup/total-recall-demos/.tr.yaml
+  pre-commit hook........
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+> torec status
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+> torec status
+✓ Daemon running on localhost:7331 (pid 3266757)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
+l...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+> torec status
+✓ Daemon running on localhost:7331 (pid 3266757)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
+l...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+────────────────────────────────────────────────────────────────────────────────
+[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
+null
+> torec status
+✓ Daemon running on localhost:7331 (pid 3266757)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
+l...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+🧠🤖 Total-Recall Check
+──────────────────────────────────────
+  What does the SRP in "SOLID" stand for?
+  1. Single Responsibility Principle
+  2. Sequential Retrieval Pattern
+  3. Safe Refactoring Protocol
+  4. Stable Release Policy
+──────────────────────────────────────
+[1-4] or Enter to skip:
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+🧠🤖 Total-Recall Check
+──────────────────────────────────────
+  What does the SRP in "SOLID" stand for?
+  1. Single Responsibility Principle
+  2. Sequential Retrieval Pattern
+  3. Safe Refactoring Protocol
+  4. Stable Release Policy
+──────────────────────────────────────
+[1-4] or Enter to skip:
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+Evaluating...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+Evaluating...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+>
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+>
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+> x
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+> x
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+>
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+[master-03 4b41538] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+>
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────

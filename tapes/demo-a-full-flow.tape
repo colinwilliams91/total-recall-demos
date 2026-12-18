@@ -1,4 +1,4 @@
-# demo-a: full flow — install → init → serve → commit → recall quiz
+# demo-a: full flow — install → init → repo → serve → commit → recall quiz
 # (doubles as the render-time reference for the other variants' shared profile)
 
 Output demo-a-full-flow.gif
@@ -21,21 +21,12 @@ Set WaitTimeout 60s
 Require git
 Require go
 
-# ── setup (off-camera) ──
+# ── setup (off-camera): env only — the daemon must not exist during the
+# go-install scene (install + live daemon wedges the later huh forms) ──
 Hide
 Type ". ./harness/env.sh && clear"
 Enter
 Wait                       # prompt back: env ready
-Show
-Type "torec serve"
-Sleep 700ms
-Hide
-Type " >/dev/null 2>&1 &"  # finish off-camera: daemon boots, job notice hidden
-Enter
-Sleep 1400ms
-Type "clear"               # wipe redirects + job PID from the visible screen
-Enter
-Sleep 400ms
 Show
 
 # ── install ──
@@ -48,6 +39,12 @@ Type "torec --version"
 Enter
 Wait
 Sleep 600ms
+
+Hide
+Type "clear"               # screen reset — the go-install scene leaves vhs's screen model stale;
+Enter                      # the form scenes ahead need a clean slate (invisible to the viewer)
+Wait
+Show
 
 # ── init (real huh forms) ──
 Type "torec init"
@@ -67,7 +64,7 @@ Tab
 Enter
 Wait+Screen /Start the daemon automatically/
 Sleep 1000ms
-Type "n"               # decline: the daemon already runs from setup
+Type "n"               # decline: the serve scene below starts it manually
 Wait
 Sleep 1000ms
 
@@ -86,6 +83,20 @@ Sleep 500ms
 Enter
 Wait
 Sleep 900ms
+
+# ── daemon (the repo boot log just said: run 'torec serve') ──
+Type "torec serve"
+Sleep 700ms
+Hide
+Ctrl+U                    # drop the theater line: a plain "&" job wedges later TUI scenes (upstream bug)
+Type "setsid torec serve >/dev/null 2>&1 </dev/null &"  # detached daemon: own session, no tty
+Enter
+Sleep 1400ms
+Type "clear"               # wipe the job notice from the visible screen
+Enter
+Sleep 400ms
+Show
+Sleep 400ms
 
 # ── daemon live ──
 Type "torec status"
@@ -111,11 +122,18 @@ Wait+Screen /Press any key/
 Type "x"
 Sleep 1200ms
 
+# the dismissing "x" leaks onto the fresh prompt line — wipe it off-camera
+Hide
+Ctrl+U
+Sleep 300ms
+Show
+
 # hold on the final frame
 Sleep 1400ms
 
 # cleanup
 Hide
-Type "kill %1 2>/dev/null"
+Type "pkill -x torec 2>/dev/null"
 Enter
+Wait
 Sleep 400ms
