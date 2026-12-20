@@ -30,23 +30,34 @@ Type "torec serve"
 Sleep 700ms
 Hide
 Ctrl+U                    # drop the theater line: a plain "&" job wedges later TUI scenes (upstream bug)
-Type "setsid torec serve >/dev/null 2>&1 </dev/null &"  # detached daemon: own session, no tty
+Type "(setsid torec serve >/dev/null 2>&1 </dev/null &)"  # subshell: never a shell job — no [1]/Done noise, no TUI hang
 Enter
 Sleep 1400ms
-Type "clear"               # wipe redirects + job PID from the visible screen
+Type ". ./harness/seed.sh"  # seed the question while still hidden (writes to the daemon's DB, prints nothing)
+Enter
+Wait
+Type "clear"               # wipe the hidden phase — seed.sh's echoed line must never appear on camera
 Enter
 Sleep 400ms
-Type ". ./harness/seed.sh"
+Show
+
+# scene: work → git add . → commit → recall check pops up
+Sleep 600ms
+Type "git add ."
+Enter
+Wait
+# theater safety: a real "git add ." would sweep the demo repo's own renders and
+# tape edits into the on-camera commit — quietly undo the staging, keep the work file
+Hide
+Type "git reset -q && git add scratch-note.md"
 Enter
 Wait
 Show
-
-# scene: work → commit → recall check pops up
-Sleep 600ms
 Type "git commit -m 'fix: handle race in cache.Save'"
 Enter
 Wait+Screen /Total-Recall Check/
-Sleep 900ms
+Wait+Screen /SRP/           # wait past the Thinking loader — the dwell below lands on the question itself
+Sleep 3200ms                # question dwell +2s of screen time (2.3s wall at PlaybackSpeed 1.15)
 
 # scene: answer
 Type "1"

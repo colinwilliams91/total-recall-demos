@@ -722,7 +722,7 @@ torec version dev
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec init
-  ***
+  *** T
 
 
 
@@ -1351,8 +1351,6 @@ Next: cd into your project and run torec repo.
 roup/total-recall-demos/.tr.yaml
   pre-commit hook........
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 >
 
 
@@ -1368,9 +1366,9 @@ null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 >
 
 
@@ -1386,9 +1384,9 @@ null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 > torec status
 
 
@@ -1404,11 +1402,11 @@ null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3266757)
+✓ Daemon running on localhost:7331 (pid 3298079)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1422,11 +1420,11 @@ recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
   resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3266757)
+✓ Daemon running on localhost:7331 (pid 3298079)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1440,11 +1438,11 @@ recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
   resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /dev/
-null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3266757)
+✓ Daemon running on localhost:7331 (pid 3298079)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1458,6 +1456,8 @@ recall:
   difficulty:   # [user]
   max_questions: 0  # [user]
   resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 >
 
@@ -1608,7 +1608,7 @@ Evaluating...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
@@ -1626,7 +1626,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
@@ -1644,7 +1644,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1662,7 +1662,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1680,7 +1680,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
@@ -1698,7 +1698,7 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 4b41538] feat: exponential backoff note
+[master-03 712b06e] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 

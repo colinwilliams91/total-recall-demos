@@ -1451,8 +1451,6 @@ Next: cd into your project and run torec repo.
   hooks dir...........
 .............. /home/colin/Projects/oss/total-recall-group/total-recall-de
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 >
 
 
@@ -1470,9 +1468,9 @@ v/null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 >
 
 
@@ -1490,9 +1488,9 @@ v/null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
 
 
@@ -1510,11 +1508,11 @@ v/null
 
 
 
+
+
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1530,11 +1528,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1550,11 +1548,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1570,11 +1568,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1590,11 +1588,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1610,11 +1608,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1630,11 +1628,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1650,11 +1648,11 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
-[1]+  Done                       setsid torec serve > /dev/null 2>&1 < /de
-v/null
 > torec status
-✓ Daemon running on localhost:7331 (pid 3263193)
+✓ Daemon running on localhost:7331 (pid 3299171)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1670,4 +1668,6 @@ recall:
   resurfacing: true  # [user]
 prompt-asset:
   drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────

@@ -33,12 +33,15 @@ same shell → silent hang.
 | plain background job, stdin = tty | hangs (n=3+, 0 bytes after echo) | hangs (demo-a failures ×3) |
 | background job, stdin = /dev/null | hangs | — |
 | `setsid torec serve >/dev/null 2>&1 </dev/null &` typed in the same shell | **hangs** (n=4, gaps 5.5–12 s) | **renders** (tape renders 3/3) |
+| `(setsid torec serve >/dev/null 2>&1 </dev/null &)` — subshell-wrapped, typed in the same shell | **renders** | **renders** (all tape renders since 2026-12-18) |
 
-The key correlation: the form hangs whenever the daemon (or even a
-sub-second `setsid` wrapper) has *ever been a background job of that shell
-session* — the transient job-table membership itself appears to poison the tty
-for later bubbletea forms. A daemon that never was a bash job (systemd/launchd,
-or spawned from outside the shell) is harmless.
+The key correlation sharpened by the subshell row: the form hangs whenever the
+daemon (or even a sub-second `setsid` wrapper) *registers as a job of the
+interactive shell* — the job-table membership itself appears to poison the tty
+for later bubbletea forms. A background process that never enters the
+interactive shell's job table (spawned from outside, or wrapped in a
+subshell so the `&` belongs to a non-interactive subshell) is harmless —
+even though it runs in the same session and on the same tty.
 
 **Ruled out:**
 
@@ -100,7 +103,7 @@ Save as `repro-serve-hang.py`:
 ```python
 #!/usr/bin/env python3
 # MODE=job (default; expected: hang) | setsid (expected: hang)
-#      | popen (control from outside the shell; expected: renders)
+#      | subshell (expected: renders) | popen (control; expected: renders)
 #      | none  (control; expected: renders)
 import os, pty, select, struct, fcntl, termios, subprocess, time
 
@@ -140,6 +143,8 @@ if MODE == "job":
     send("torec serve >/dev/null 2>&1 &\r")
 elif MODE == "setsid":
     send("setsid torec serve >/dev/null 2>&1 </dev/null &\r")
+elif MODE == "subshell":
+    send("(setsid torec serve >/dev/null 2>&1 </dev/null &)\r")
 elif MODE == "popen":
     subprocess.Popen(
         [os.path.join(DEMO_ROOT, "bin", "torec"), "serve"],
@@ -172,7 +177,8 @@ except ProcessLookupError:
 ```
 
 Machine-verified expectations on the fb0e03d build:
-`job -> False`, `setsid -> False`, `popen -> True`, `none -> True`.
+`job -> False`, `setsid -> False`, `subshell -> True`, `popen -> True`,
+`none -> True`.
 
 Quirks that cost us hours — don't repeat them: a raw pty needs a real window
 size (a 0×0 pty breaks huh's layout silently); probe keystrokes must be real
@@ -185,13 +191,13 @@ the TUI stalls at a bare footer line.
 ## Demos-repo workarounds currently in place (do not remove prematurely)
 
 - **All three tapes** keep the on-camera `torec serve` theater but launch the
-  real daemon detached: hidden `Ctrl+U` discards the typed line, then
-  `setsid torec serve >/dev/null 2>&1 </dev/null &` runs it. Caveat from the
-  matrix: that line still hangs a raw pty — it has rendered cleanly in 3/3 vhs
-  tape renders (demo-a quiz ×2, demo-b quiz), but if a future render ever
-  hangs at a post-serve TUI, fall back to launching the daemon from outside
-  the render shell entirely (the `popen` control above; e.g. a harness helper
-  invoked with `subprocess`-style detachment).
+  real daemon via a subshell: hidden `Ctrl+U` discards the typed line, then
+  `(setsid torec serve >/dev/null 2>&1 </dev/null &)` runs it. This form is
+  belt-and-braces: the daemon never enters the interactive shell's job table,
+  so no `[1] PID` / `[1]+ Done` notices leak onto the screen (bash reports
+  finished jobs one prompt *after* any `clear`, so job notices otherwise
+  survive into the visible scenes), and the raw-pty form hang does not
+  trigger either.
 - **demo-a** additionally: daemon boots *after* the repo scene, and a hidden
   `clear` follows the `go install` scene (see appendix).
 - **Both quiz tapes** wipe the leaked dismissal key with a hidden `Ctrl+U`

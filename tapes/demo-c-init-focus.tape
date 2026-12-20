@@ -79,7 +79,7 @@ Type "torec serve"
 Sleep 900ms
 Hide
 Ctrl+U                    # drop the theater line: a plain "&" job wedges later TUI scenes (upstream bug)
-Type "setsid torec serve >/dev/null 2>&1 </dev/null &"  # detached daemon: own session, no tty
+Type "(setsid torec serve >/dev/null 2>&1 </dev/null &)"  # subshell: never a shell job — no [1]/Done noise, no TUI hang
 Enter
 Sleep 1400ms
 Type "clear"               # wipe redirects + job PID from the visible screen
