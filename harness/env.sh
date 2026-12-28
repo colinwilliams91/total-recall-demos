@@ -12,8 +12,16 @@ mkdir -p "$DEMO_ROOT/.tmp-tr-home"
 export TR_HOME="$DEMO_ROOT/.tmp-tr-home"
 export PATH="$DEMO_ROOT/bin:$PATH"
 
-# kill stale demo daemons from a previous failed render (app daemon only)
+# NB: `set -e` above hardens this script only — but sourcing it into the
+# render's interactive shell makes errexit PERSIST there, where any later
+# failing command (e.g. a no-match pkill in a tape cleanup) kills the shell
+# mid-tape. Restore the caller's default before returning.
+set +e
+
+# kill stale demo daemons from a previous failed render (app daemon + any
+# leftover quiz shim — a stale shim would hold :7331 against the next render)
 pkill -f "torec serve" 2>/dev/null || true
+pkill -f "harness/shim_daemon" 2>/dev/null || true
 sleep 0.3
 
 torec config set ai.provider anthropic >/dev/null 2>&1 || true

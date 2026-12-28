@@ -9,7 +9,7 @@ BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 DB="$TR_HOME/memory.db"
 sqlite3 "$DB" "
 INSERT INTO questions (question_type, status, question, repo, branch)
-VALUES ('multiple_choice', 'queued', 'What does the SRP in \"SOLID\" stand for?', '$REPO', '$BRANCH');
+VALUES ('multiple_choice', 'queued', 'What does the S in \"SOLID\" stand for?', '$REPO', '$BRANCH');
 INSERT INTO choices (question_id, position, text, is_correct)
 VALUES
   ((SELECT max(id) FROM questions), 0, 'Single Responsibility Principle', 1),
@@ -19,3 +19,6 @@ VALUES
 INSERT INTO question_events (question_id, event_type, actor)
 VALUES ((SELECT max(id) FROM questions), 'queued', 'system');
 "
+
+# don't leak errexit into the sourcing shell (see env.sh's set +e note)
+set +e

@@ -1,0 +1,1673 @@
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and
+┃ extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and
+┃ extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and
+┃ extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+┃ 🧠  Enable conversation analysis?
+┃ Would you like Total Recall to analyze your AI assistant
+┃ conversations to generate smarter, more relevant quiz questions?
+┃
+┃ When enabled, the model looks at what you and your AI discuss and
+┃ extracts
+┃ only the concepts — nothing else is kept. Raw conversation text
+┃ is never stored.
+┃
+┃ You can change this anytime by editing ~/.tr/config.yaml.
+┃
+┃                            Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃ > Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃ > Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃   Anthropic (Claude) — recommended
+┃ > OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ 🤖  AI Provider
+┃ Which AI provider should generate your recall questions?
+┃ > Anthropic (Claude) — recommended
+┃   OpenAI (e.g. gpt-4o)
+┃   Groq  (cloud · fast · free tier)
+┃   Qwen  (e.g. qwen3.7-max)
+┃   MiniMax  (e.g. MiniMax-M3)
+┃   DeepSeek  (e.g. deepseek-v4-pro)
+┃   OpenRouter  (catalog · deepseek-v4-flash:free)
+┃   OpenCode Go  (opencode.ai · glm-5.3-flash)
+┃   Ollama  (local)
+┃   LM Studio  (local)
+┃   Custom  (advanced — any OpenAI-compatible endpoint)
+
+↑ up • ↓ down • / filter • enter submit
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export
+┃ ANTHROPIC_API_KEY=sk-...).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export
+┃ ANTHROPIC_API_KEY=sk-...).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export
+┃ ANTHROPIC_API_KEY=sk-...).
+┃ > env:ANTHROPIC_API_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export
+┃ ANTHROPIC_API_KEY=sk-...).
+┃ >
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+┃ API Key
+┃ Use env:VAR_NAME so your key is never stored in plaintext.
+┃ Set the variable in your shell profile (e.g. export
+┃ ANTHROPIC_API_KEY=sk-...).
+┃ > env:TR_DEMO_KEY
+
+  Model
+  Model name to use for recall questions.
+  > claude-sonnet-4-5
+
+enter next
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+  API Key
+  Use env:VAR_NAME so your key is never stored in plaintext.
+  Set the variable in your shell profile (e.g. export
+  ANTHROPIC_API_KEY=sk-...).
+  > env:TR_DEMO_KEY
+
+┃ Model
+┃ Model name to use for recall questions.
+┃ > claude-sonnet-4-5
+
+shift+tab back • enter submit
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+┃ 🚀  Start the daemon automatically at login?
+┃ Keeps recall questions flowing across reboots without you running 'torec
+┃ serve'.
+┃ 'torec stop' still works — autostart only kicks in again at the next
+┃ login.
+┃
+┃                               Yes     No
+
+←/→ toggle • enter submit • y Yes • n No
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+>
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Enable pre-commit hook?
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+┃                             Yes     No
+
+  Enable commit-msg hook?
+  No-op on its own — pre-commit handles all recall dispatch on commit.
+  Enable only to chain an existing commit-msg hook.
+
+                              Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Enable pre-commit hook?
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+┃                             Yes     No
+
+  Enable commit-msg hook?
+  No-op on its own — pre-commit handles all recall dispatch on commit.
+  Enable only to chain an existing commit-msg hook.
+
+                              Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+┃ Enable pre-commit hook?
+┃ Triggers a recall check on every commit. Highest signal — runs most
+┃ frequently.
+┃
+┃                             Yes     No
+
+  Enable commit-msg hook?
+  No-op on its own — pre-commit handles all recall dispatch on commit.
+  Enable only to chain an existing commit-msg hook.
+
+                              Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Enable pre-commit hook?
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+                              Yes     No
+
+┃ Enable commit-msg hook?
+┃ No-op on its own — pre-commit handles all recall dispatch on commit.
+┃ Enable only to chain an existing commit-msg hook.
+┃
+┃                             Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Enable pre-commit hook?
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+                              Yes     No
+
+┃ Enable commit-msg hook?
+┃ No-op on its own — pre-commit handles all recall dispatch on commit.
+┃ Enable only to chain an existing commit-msg hook.
+┃
+┃                             Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Enable pre-commit hook?
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+                              Yes     No
+
+  Enable commit-msg hook?
+  No-op on its own — pre-commit handles all recall dispatch on commit.
+  Enable only to chain an existing commit-msg hook.
+
+                              Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+  Enable pre-commit hook?
+  Triggers a recall check on every commit. Highest signal — runs most
+  frequently.
+
+                              Yes     No
+
+  Enable commit-msg hook?
+  No-op on its own — pre-commit handles all recall dispatch on commit.
+  Enable only to chain an existing commit-msg hook.
+
+                              Yes     No
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+> torec init
+
+✓ User config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tmp-tr-home/config.yaml
+  Conversation analysis: enabled
+
+Next: cd into your project and run torec repo.
+> torec repo
+✓ Repo config saved to /home/colin/Projects/oss/total-recall-group/total-r
+ecall-demos/.tr.yaml
+  ✓ pre-commit: installed
+✓ Installed 1 hook(s) into /home/colin/Projects/oss/total-recall-group/tot
+al-recall-demos/.git/hooks
+  Start the daemon with: torec serve
+
+  📬  A post-commit hook will be installed that surfaces a recall question
+      in your terminal after each successful commit ('torec ask').
+      It exits silently in CI/CD environments with no TTY.
+✓ Installed post-commit hook
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
+> torec status
+✓ Daemon running on localhost:7331 (pid 390883)
+🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
+vel...
+
+privacy:
+  conversation_analysis: true  # [user]
+ai:
+  provider: anthropic  # [user]
+  model: claude-sonnet-4-5  # [user]
+  api-key: env:TR_DEMO_KEY  # [user]
+recall:
+  difficulty:   # [user]
+  max_questions: 0  # [user]
+  resurfacing: true  # [user]
+prompt-asset:
+  drift-warning-days: 0  # [user]
+hooks:
+  pre-commit: true  # [repo]
+────────────────────────────────────────────────────────────────────────────────
