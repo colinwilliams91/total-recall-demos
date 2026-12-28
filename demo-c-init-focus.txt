@@ -1349,7 +1349,7 @@ Next: cd into your project and run torec repo.
 -group/total-recall-demos/.tr.yaml
   pre-commit hook................... INSTALLED
   hooks dir...........
-...
+....
 ────────────────────────────────────────────────────────────────────────────────
 > torec init
   *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
@@ -1512,7 +1512,7 @@ Next: cd into your project and run torec repo.
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1532,7 +1532,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1552,7 +1552,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1572,7 +1572,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1592,7 +1592,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1612,7 +1612,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1632,7 +1632,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 
@@ -1652,7 +1652,7 @@ hooks:
   pre-commit: true  # [repo]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3299171)
+✓ Daemon running on localhost:7331 (pid 70729)
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  le
 vel...
 

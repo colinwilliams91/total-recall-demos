@@ -84,15 +84,25 @@ Enter
 Wait
 Sleep 900ms
 
+Hide
+Type "clear"               # model resync (same cure as the post-install clear) — keeps the
+Enter                      # serve scene's Screen-wait reliable after the repo boot log's writes
+Wait
+Show
+Sleep 400ms
+
 # ── daemon (the repo boot log just said: run 'torec serve') ──
 Type "torec serve"
-Sleep 700ms
+Enter                      # real run on camera: the binary prints its own boot line
+Wait+Screen /daemon running/
+Sleep 1000ms               # hold on the boot line
 Hide
-Ctrl+U                    # drop the theater line: a plain "&" job wedges later TUI scenes (upstream bug)
-Type "(setsid torec serve >/dev/null 2>&1 </dev/null &)"  # subshell: never a shell job — no [1]/Done noise, no TUI hang
+Ctrl+C                     # stop the real serve off-camera; :7331 passes to the shim
+Sleep 600ms
+Type "(setsid python3 harness/shim_daemon.py >/dev/null 2>&1 </dev/null &)"  # shim: status view + canned quiz, no key, no network
 Enter
 Sleep 1400ms
-Type "clear"               # wipe the job notice from the visible screen
+Type "clear"               # wipe the hidden phase
 Enter
 Sleep 400ms
 Show
@@ -106,7 +116,7 @@ Sleep 900ms
 
 # ── commit → recall question ──
 Hide
-Type ". ./harness/seed.sh && clear"
+Type "clear"
 Enter
 Wait
 Show
@@ -114,6 +124,7 @@ Sleep 400ms
 Type "git commit -m 'feat: exponential backoff note'"
 Enter
 Wait+Screen /Total-Recall Check/
+Wait+Screen /S in SOLID/   # anchor past the Thinking loader so the dwell lands on the question
 Sleep 800ms
 Type "1"
 Wait+Screen /Evaluating/
@@ -133,7 +144,7 @@ Sleep 1400ms
 
 # cleanup
 Hide
-Type "pkill -x torec 2>/dev/null"
+Type "pkill -x torec 2>/dev/null || true; pkill -f harness/shim_daemon 2>/dev/null || true"
 Enter
 Wait
 Sleep 400ms

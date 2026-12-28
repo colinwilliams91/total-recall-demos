@@ -508,7 +508,43 @@
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec serve
+✓ Total Recall daemon running on localhost:7331
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+✓ Total Recall daemon running on localhost:7331
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+✓ Total Recall daemon running on localhost:7331
 
 
 
@@ -675,7 +711,7 @@
 
 🧠🤖 Total-Recall Check
 ──────────────────────────────────────
-  What does the SRP in "SOLID" stand for?
+  What does the S in SOLID stand for?
   1. Single Responsibility Principle
   2. Sequential Retrieval Pattern
   3. Safe Refactoring Protocol
@@ -693,7 +729,7 @@
 
 🧠🤖 Total-Recall Check
 ──────────────────────────────────────
-  What does the SRP in "SOLID" stand for?
+  What does the S in SOLID stand for?
   1. Single Responsibility Principle
   2. Sequential Retrieval Pattern
   3. Safe Refactoring Protocol
@@ -711,7 +747,7 @@
 
 🧠🤖 Total-Recall Check
 ──────────────────────────────────────
-  What does the SRP in "SOLID" stand for?
+  What does the S in SOLID stand for?
   1. Single Responsibility Principle
   2. Sequential Retrieval Pattern
   3. Safe Refactoring Protocol
@@ -762,17 +798,53 @@ Evaluating...
 > git add .
 > git reset -q && git add scratch-note.md
 > git commit -m 'fix: handle race in cache.Save'
+Evaluating...
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git add .
+> git reset -q && git add scratch-note.md
+> git commit -m 'fix: handle race in cache.Save'
 
 
 Press any key to continue...
 ✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
+
+  The S in SOLID is Single Responsibility — a module should have one
+ reason to change.
+
+[master-03 e4141c5] fix: handle race in cache.Save
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
 
 
+────────────────────────────────────────────────────────────────────────────────
+> git add .
+> git reset -q && git add scratch-note.md
+> git commit -m 'fix: handle race in cache.Save'
 
+
+Press any key to continue...
+✓ Correct.
+
+  The S in SOLID is Single Responsibility — a module should have one
+ reason to change.
+
+[master-03 e4141c5] fix: handle race in cache.Save
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+> 1
 
 
 
@@ -784,16 +856,34 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
+
+  The S in SOLID is Single Responsibility — a module should have one
+ reason to change.
+
+[master-03 e4141c5] fix: handle race in cache.Save
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+> 1
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git add .
+> git reset -q && git add scratch-note.md
+> git commit -m 'fix: handle race in cache.Save'
+
+
+Press any key to continue...
+✓ Correct.
+
+  The S in SOLID is Single Responsibility — a module should have one
+ reason to change.
+
+[master-03 e4141c5] fix: handle race in cache.Save
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
 
 
 
-
-
-
-
 ────────────────────────────────────────────────────────────────────────────────
 > git add .
 > git reset -q && git add scratch-note.md
@@ -802,67 +892,13 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
- 1 file changed, 1 insertion(+), 1 deletion(-)
-> x
 
+  The S in SOLID is Single Responsibility — a module should have one
+ reason to change.
 
-
-
-
-
-
-────────────────────────────────────────────────────────────────────────────────
-> git add .
-> git reset -q && git add scratch-note.md
-> git commit -m 'fix: handle race in cache.Save'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
- 1 file changed, 1 insertion(+), 1 deletion(-)
-> x
-
-
-
-
-
-
-
-────────────────────────────────────────────────────────────────────────────────
-> git add .
-> git reset -q && git add scratch-note.md
-> git commit -m 'fix: handle race in cache.Save'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
+[master-03 e4141c5] fix: handle race in cache.Save
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
-
-
-
-
-
-
-
-────────────────────────────────────────────────────────────────────────────────
-> git add .
-> git reset -q && git add scratch-note.md
-> git commit -m 'fix: handle race in cache.Save'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 1ccf268] fix: handle race in cache.Save
- 1 file changed, 1 insertion(+), 1 deletion(-)
->
-
-
-
-
 
 
 

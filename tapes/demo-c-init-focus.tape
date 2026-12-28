@@ -102,7 +102,7 @@ Sleep 2000ms
 
 # cleanup
 Hide
-Type "pkill -x torec 2>/dev/null"
+Type "pkill -x torec 2>/dev/null || true"
 Enter
 Wait
 Sleep 400ms

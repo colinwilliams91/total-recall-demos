@@ -1315,41 +1315,113 @@ Next: cd into your project and run torec repo.
 roup/total-recall-demos/.tr.yaml
   pre-commit hook........
 ────────────────────────────────────────────────────────────────────────────────
-> torec init
-  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
-  ----------------------------------------
-  torec on PATH..................... OK
-  conversation analysis............. ENABLED
+>
 
-  ai provider....................... anthropic / claude-sonnet-4-5
-  user config....................... /home/colin/Projects/oss/total-recall-g
-roup/total-recall-demos/.tmp-tr-home/config.yaml
-  daemon autostart.................. OFF
-  recall loop....................... ARMED
 
-Next: cd into your project and run torec repo.
-> torec repo
-  repo config....................... /home/colin/Projects/oss/total-recall-g
-roup/total-recall-demos/.tr.yaml
-  pre-commit hook........
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ────────────────────────────────────────────────────────────────────────────────
-> torec init
-  *** TOTAL RECALL dev :: MEMORY SYSTEMS ***
-  ----------------------------------------
-  torec on PATH..................... OK
-  conversation analysis............. ENABLED
+>
 
-  ai provider....................... anthropic / claude-sonnet-4-5
-  user config....................... /home/colin/Projects/oss/total-recall-g
-roup/total-recall-demos/.tmp-tr-home/config.yaml
-  daemon autostart.................. OFF
-  recall loop....................... ARMED
 
-Next: cd into your project and run torec repo.
-> torec repo
-  repo config....................... /home/colin/Projects/oss/total-recall-g
-roup/total-recall-demos/.tr.yaml
-  pre-commit hook........
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+✓ Total Recall daemon running on localhost:7331
+2026/12/20 16:27:44 [warn] AI provider key "env:TR_DEMO_KEY" resolved to emp
+ty — AI features will be disabled.
+2026/12/20 16:27:44 [warn] Set the variable before starting the daemon, or o
+pen a new terminal after setting it.
+2026/12/20 16:27:44 [warn] To set for this session only: $env:TR_DEMO_KEY =
+"your-key"  (PowerShell) / export TR_DEMO_KEY=your-key  (bash)
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+✓ Total Recall daemon running on localhost:7331
+2026/12/20 16:27:44 [warn] AI provider key "env:TR_DEMO_KEY" resolved to emp
+ty — AI features will be disabled.
+2026/12/20 16:27:44 [warn] Set the variable before starting the daemon, or o
+pen a new terminal after setting it.
+2026/12/20 16:27:44 [warn] To set for this session only: $env:TR_DEMO_KEY =
+"your-key"  (PowerShell) / export TR_DEMO_KEY=your-key  (bash)
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> torec serve
+✓ Total Recall daemon running on localhost:7331
+2026/12/20 16:27:44 [warn] AI provider key "env:TR_DEMO_KEY" resolved to emp
+ty — AI features will be disabled.
+2026/12/20 16:27:44 [warn] Set the variable before starting the daemon, or o
+pen a new terminal after setting it.
+2026/12/20 16:27:44 [warn] To set for this session only: $env:TR_DEMO_KEY =
+"your-key"  (PowerShell) / export TR_DEMO_KEY=your-key  (bash)
+
+
+
+
+
+
+
+
+
 ────────────────────────────────────────────────────────────────────────────────
 >
 
@@ -1406,7 +1478,7 @@ roup/total-recall-demos/.tr.yaml
 
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3298079)
+✓ Daemon running on localhost:7331
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1424,7 +1496,7 @@ prompt-asset:
   drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3298079)
+✓ Daemon running on localhost:7331
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1442,7 +1514,7 @@ prompt-asset:
   drift-warning-days: 0  # [user]
 ────────────────────────────────────────────────────────────────────────────────
 > torec status
-✓ Daemon running on localhost:7331 (pid 3298079)
+✓ Daemon running on localhost:7331
 🧠🔧YAML file values suffixed by scope, e.g.  [user]  level or  [repo]  leve
 l...
 
@@ -1535,7 +1607,7 @@ prompt-asset:
 
 🧠🤖 Total-Recall Check
 ──────────────────────────────────────
-  What does the SRP in "SOLID" stand for?
+  What does the S in SOLID stand for?
   1. Single Responsibility Principle
   2. Sequential Retrieval Pattern
   3. Safe Refactoring Protocol
@@ -1553,7 +1625,25 @@ prompt-asset:
 
 🧠🤖 Total-Recall Check
 ──────────────────────────────────────
-  What does the SRP in "SOLID" stand for?
+  What does the S in SOLID stand for?
+  1. Single Responsibility Principle
+  2. Sequential Retrieval Pattern
+  3. Safe Refactoring Protocol
+  4. Stable Release Policy
+──────────────────────────────────────
+[1-4] or Enter to skip:
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+🧠🤖 Total-Recall Check
+──────────────────────────────────────
+  What does the S in SOLID stand for?
   1. Single Responsibility Principle
   2. Sequential Retrieval Pattern
   3. Safe Refactoring Protocol
@@ -1604,31 +1694,13 @@ Evaluating...
 
 ────────────────────────────────────────────────────────────────────────────────
 > git commit -m 'feat: exponential backoff note'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
- 1 file changed, 1 insertion(+), 1 deletion(-)
->
+Evaluating...
 
 
 
 
 
 
-
-
-
-────────────────────────────────────────────────────────────────────────────────
-> git commit -m 'feat: exponential backoff note'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
- 1 file changed, 1 insertion(+), 1 deletion(-)
->
 
 
 
@@ -1644,7 +1716,29 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
+
+  The S in SOLID is Single Responsibility — a module should have one reason
+to change.
+
+[master-03 fe5582d] feat: exponential backoff note
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+
+  The S in SOLID is Single Responsibility — a module should have one reason
+to change.
+
+[master-03 fe5582d] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1652,17 +1746,17 @@ Press any key to continue...
 
 
 
-
-
-
-
 ────────────────────────────────────────────────────────────────────────────────
 > git commit -m 'feat: exponential backoff note'
 
 
 Press any key to continue...
 ✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
+
+  The S in SOLID is Single Responsibility — a module should have one reason
+to change.
+
+[master-03 fe5582d] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 > x
 
@@ -1670,6 +1764,20 @@ Press any key to continue...
 
 
 
+────────────────────────────────────────────────────────────────────────────────
+> git commit -m 'feat: exponential backoff note'
+
+
+Press any key to continue...
+✓ Correct.
+
+  The S in SOLID is Single Responsibility — a module should have one reason
+to change.
+
+[master-03 fe5582d] feat: exponential backoff note
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+>
+
 
 
 
@@ -1680,31 +1788,13 @@ Press any key to continue...
 
 Press any key to continue...
 ✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
+
+  The S in SOLID is Single Responsibility — a module should have one reason
+to change.
+
+[master-03 fe5582d] feat: exponential backoff note
  1 file changed, 1 insertion(+), 1 deletion(-)
 >
-
-
-
-
-
-
-
-
-
-────────────────────────────────────────────────────────────────────────────────
-> git commit -m 'feat: exponential backoff note'
-
-
-Press any key to continue...
-✓ Correct.
-[master-03 712b06e] feat: exponential backoff note
- 1 file changed, 1 insertion(+), 1 deletion(-)
->
-
-
-
-
 
 
 

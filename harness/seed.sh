@@ -19,3 +19,6 @@ VALUES
 INSERT INTO question_events (question_id, event_type, actor)
 VALUES ((SELECT max(id) FROM questions), 'queued', 'system');
 "
+
+# don't leak errexit into the sourcing shell (see env.sh's set +e note)
+set +e
